@@ -2,8 +2,6 @@
 
 A YouTube-style video sharing platform built with **TypeScript, Next.js and Express.js** and deployed on **Google Cloud**. Users sign in with Google, upload videos, and watch them after they have been transcoded by an event-driven processing service.
 
-![Architecture](docs/architecture.png)
-
 ## Features
 
 - Browse a list of uploaded videos
